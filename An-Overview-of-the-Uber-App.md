@@ -13,8 +13,6 @@ The Uber app allows you to:
 
 ### Example
 
-![Uber Overview](https://github.com/RNosker/Intro_to_Software_Documentation/blob/main/overview.jpg)
-
 ### Important Information
 
 To find out if the Uber app is available in your location, see this article. 
