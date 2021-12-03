@@ -19,6 +19,6 @@ Here is a screenshot of the main screen of the Uber app.
 
 ### Important Information
 
-To find out if the Uber app is available in your location, see this article. 
+To find out if the Uber app is available in your location, see this article.
 
-(insert link to reference) 
+[Availability of the Uber App](https://github.com/RNosker/Project/wiki/Availability-of-the-Uber-App)
