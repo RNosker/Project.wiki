@@ -16,5 +16,9 @@ Before booking a ride with the Uber app, you will need to attach a form of payme
 5. Select 'Confirm Uber' (the exact button will reflect your vehicle choice). 
 6. When the driver accepts your request, you will see their real-time location, as well as estimated time of arrival.  
 
-### Example 
+### Screenshot
+
+Here is a screenshot of the Ride feature in Uber. 
+
+![Get a Ride](https://github.com/RNosker/Intro_to_Software_Documentation/blob/main/book%20a%20ride.PNG) 
 
