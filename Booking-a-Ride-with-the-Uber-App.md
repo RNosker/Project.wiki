@@ -13,7 +13,7 @@ Before booking a ride with the Uber app, you will need to add a form of payment 
 
 ### Steps 
 
-1. Select the 'Ride' icon located at the top left of the screen.
+1. Select the **Ride** icon located at the top left of the screen.
 2. Enter the address of your pickup location in the box labeled '**Pickup Location**'.
 3. Enter the address of the location to where you wish to go in the box labeled '**Where to**?'
 4. Select your ride from the list of options (you will see options such as: UberX, Van, UberPet, and Uber Black. These options allow you to choose from regular cars, more spacious rides, pet-friendly vehicles, or high-end cars with top-rated drivers). 
