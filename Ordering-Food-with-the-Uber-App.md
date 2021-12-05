@@ -23,3 +23,7 @@ Before ordering food with the Uber app, you will need to add a form of payment t
 9. Select **Next** to place your order. 
 
 ### Screenshot
+
+Here is a screenshot of the main page of Uber Eats. 
+
+![Uber Eats Screenshot](https://github.com/RNosker/Project/blob/main/Screenshot%20Uber%20Eats.PNG)
