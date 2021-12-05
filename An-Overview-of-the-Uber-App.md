@@ -11,9 +11,13 @@ The Uber app allows you to:
 2. Order food from an associated restuarant and have it delivered to your location
 3. Find and rent electric bicycles or scooters located near you using '2-wheels'
 
-### Video
+### What is Uber
 
-Insert video and thumbnail 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=_RR5xtp4jg4"> 
+		<img src="https://img.youtube.com/vi/_RR5xtp4jg4/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
 
 ### Screenshot
 
