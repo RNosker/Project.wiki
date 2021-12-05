@@ -29,4 +29,4 @@ Here is a screenshot of the main screen of the Uber app.
 
 To find out if Uber is available in your location, see this article.
 
-[Availability of the Uber](https://github.com/RNosker/Project/wiki/Availability-of-the-Uber-App)
+[Availability of Uber](https://github.com/RNosker/Project/wiki/Availability-of-the-Uber-App)
