@@ -5,7 +5,7 @@ Here you will discover how to add payment information to your Uber account.
 
 ### Prerequisites
 
-Uber accepts many different forms of payment. For accepted forms of payment, see the articles below.
+Uber accepts many different forms of payment. For accepted forms of payment, see the following article.
 
 [Accepted Forms of Payment](https://github.com/RNosker/Project/wiki/Accepted-Forms-of-Payment)
 
