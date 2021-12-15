@@ -30,9 +30,10 @@ Uber accepts many different forms of payment. For accepted forms of payment, see
 
 6. Enter your credit card number, expiration date, CVV number. 
 7. Select the appropriate location information associated with the credit card billing.
-8. Select **Save**. 
 
-### Screenshots
+![Add Credit Card Info](https://github.com/RNosker/Project/blob/main/Add%20Credit%20Card.PNG)
+
+8. Select **Save**. 
 
 
 
