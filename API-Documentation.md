@@ -1,5 +1,7 @@
 ## Summary 
-This is a link to the API documentation: https://app.swaggerhub.com/apis/Robert-Nosker/Project_Sample/1.0.0
+This is a link to the API documentation: https://app.swaggerhub.com/apis-docs/Robert-Nosker/Project_Sample/1.0.0
+
+
 
 Hi Jordan, 
 
