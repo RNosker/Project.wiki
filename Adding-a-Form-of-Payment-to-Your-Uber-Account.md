@@ -25,6 +25,9 @@ Uber accepts many different forms of payment. For accepted forms of payment, see
 ![Add Payment Information](https://raw.githubusercontent.com/RNosker/Project/main/Add%20Payment.PNG)
 
 5. Select **Credit Card** to add a Credit Card, or **PayPal** to connect Uber to your PayPal account (Paypal users will be taken to Paypal's website to verify account information)
+
+
+
 6. Enter your credit card number, expiration date, CVV number. 
 7. Select the appropriate location information associated with the credit card billing.
 8. Select **Save**. 
